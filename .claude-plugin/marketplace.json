@@ -1,0 +1,11 @@
+{
+  "name": "ig-studio-marketplace",
+  "owner": { "name": "Fatih Babuz" },
+  "plugins": [
+    {
+      "name": "ig-studio",
+      "source": "./plugins/ig-studio",
+      "description": "Publish and schedule Instagram Reels, photo posts and carousels, and answer DMs and comments, with the user's approval."
+    }
+  ]
+}
