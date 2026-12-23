@@ -1,9 +1,14 @@
 {
   "name": "ig-studio",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Publish and schedule Instagram Reels, photo posts and carousels through your own browser, analyze your insights and get advice on reach and followers. Nothing is posted without your approval.",
   "author": {
     "name": "tatibabuz"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://github.com/tatibabuz/ig-studio",
+  "repository": "https://github.com/tatibabuz/ig-studio",
+  "supportUrl": "https://github.com/tatibabuz/ig-studio/issues",
+  "documentationUrl": "https://github.com/tatibabuz/ig-studio/blob/main/plugins/ig-studio/README.md",
+  "privacyPolicyUrl": "https://github.com/tatibabuz/ig-studio/blob/main/plugins/ig-studio/PRIVACY.md"
 }
