@@ -37,6 +37,10 @@ Nothing is published without your approval.
 
 Publishing and removing a Reel, and reading account and per-Reel insights. Carousel publishing was tried only up to the caption screen. Single photos, scheduling and macOS are not yet tested.
 
+## Data
+
+The plugin has no server and keeps no data of its own. In your browser, at your request, it reads your Instagram profile and insights and uploads your files and captions to instagram.com. A scheduled post keeps its file path and caption in the Claude scheduled task. Not intended for people under 18.
+
 ## Risk
 
 The plugin operates the instagram.com website in your browser. Instagram's terms restrict automated use, so your account could be warned or limited. Instagram can also change its interface at any time. Use at your own risk. Not affiliated with Meta or Anthropic.
