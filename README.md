@@ -6,6 +6,7 @@ A Claude plugin for publishing to Instagram, reading your own insights and plann
 | --- | --- |
 | `publish` | Reels, photo posts and carousels, captions and hashtags, scheduling, Story preparation, removal |
 | `insights` | Reads your account and per-Reel numbers and reports what works |
+| `edit` | Trims, captions and normalises a Reel; keeps the source file |
 | `growth` | Hooks, content ideas, experiments and profile advice based on your data |
 
 ## Requirements

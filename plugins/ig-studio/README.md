@@ -6,12 +6,14 @@ A Claude plugin for publishing to Instagram, reading your own insights and plann
 | --- | --- |
 | `publish` | Reels, photo posts and carousels, captions and hashtags, scheduling, Story preparation, removal |
 | `insights` | Reads your account and per-Reel numbers and reports what works |
+| `edit` | Cuts dead air, adds a title and captions, normalises audio. The source file is kept |
 | `growth` | Hooks, content ideas, experiments and profile advice based on your data |
 
 ## Requirements
 
 - A computer with Chrome open and Claude in Chrome connected, signed in to your account on instagram.com.
 - A professional account (Business or Creator) for insights.
+- For `edit`: ffmpeg, Python 3 and Pillow where the video is.
 
 No Instagram password, API key or connector is needed by the plugin.
 
