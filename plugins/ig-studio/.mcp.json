@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "instagram": {
-      "type": "http",
-      "url": "https://mcp.lia.im/instagram"
-    }
-  }
-}

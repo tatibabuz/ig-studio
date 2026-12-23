@@ -1,9 +1,9 @@
 {
   "name": "ig-studio",
-  "version": "0.2.0",
-  "description": "Publish Instagram Reels, photo posts and carousels through the user's own browser, prepare Stories, plan captions and a content calendar, and answer DMs and comments. Every post and reply needs the user's approval.",
+  "version": "0.3.0",
+  "description": "Publish and schedule Instagram Reels, photo posts and carousels through your own browser, analyze your insights and get advice on reach and followers. Nothing is posted without your approval.",
   "author": {
     "name": "tatibabuz"
   },
-  "license": "Apache-2.0"
+  "license": "MIT"
 }

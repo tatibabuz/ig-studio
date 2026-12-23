@@ -5,7 +5,7 @@ description: This skill should be used when the user asks to publish, post, repo
 
 # Publish to Instagram
 
-Reply in the user's language. This skill publishes through the instagram.com website in the user's own Chrome. It extends the `inbox` skill; the connector cannot publish or delete. Say something was published or removed only after checking the profile or `list_recent_posts`.
+Reply in the user's language. This skill publishes through the instagram.com website in the user's own Chrome. Say something was published or removed only after checking the profile page.
 
 ## What works
 
@@ -20,7 +20,7 @@ Reply in the user's language. This skill publishes through the instagram.com web
 
 Take the account name, content rules, language, posting time and calendar from the conversation or the user's files. Ask only for what the current task needs. Never assume an account: confirm that the one signed in to Chrome is the one the user means.
 
-The connector's `list_recent_posts` gives no view counts. For performance, read the profile's Reels tab or ask for an insights screenshot.
+For performance use the `insights` skill, and for growth advice the `growth` skill.
 
 ## Content
 
@@ -32,7 +32,7 @@ The connector's `list_recent_posts` gives no view counts. For performance, read 
 
 ## Before any post
 
-1. Check `list_recent_posts` so the same content is not posted twice.
+1. Check the profile grid so the same content is not posted twice.
 2. Open the file and check the picture and on-screen text.
 3. `file_upload` accepts 3.8 MB per call in total. Re-encode a larger video in two passes, choosing the bitrate so the result lands near 3.4 MB (about 27000 / duration in seconds, in kbit/s, audio included):
    `ffmpeg -y -i in.mp4 -c:v libx264 -preset slow -b:v <rate>k -pix_fmt yuv420p -pass 1 -an -f null /dev/null && ffmpeg -y -i in.mp4 -c:v libx264 -preset slow -b:v <rate>k -pix_fmt yuv420p -pass 2 -c:a copy -movflags +faststart out.mp4`
@@ -52,7 +52,7 @@ Button names below are in English; match them by meaning when the interface uses
 5. Enter the caption and hashtags.
 6. If the media needs it, turn ON the "Add AI label" switch (off by default).
 7. Share and wait up to about a minute.
-8. Verify with `list_recent_posts`, give the link, close the tabs opened.
+8. Reload the profile, confirm the new post is there, give its link, close the tabs opened.
 
 ## Photo and carousel
 
@@ -94,7 +94,3 @@ Go as far as the caption screen, close the dialog, discard the draft, and check 
 ## Remove a post
 
 Only on the user's request. Confirm which link, open it, menu, Delete, confirm. Check that only that post is gone. It stays recoverable in "Recently deleted" for 30 days.
-
-## Weekly review
-
-Collect views, compare by topic and hook, do more of what holds and replace what does not. Draw no firm conclusion from little data.

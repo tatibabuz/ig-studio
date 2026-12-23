@@ -1,11 +1,13 @@
 {
   "name": "ig-studio-marketplace",
-  "owner": { "name": "tatibabuz" },
+  "owner": {
+    "name": "tatibabuz"
+  },
   "plugins": [
     {
       "name": "ig-studio",
       "source": "./plugins/ig-studio",
-      "description": "Publish and schedule Instagram Reels, photo posts and carousels, and answer DMs and comments, with the user's approval."
+      "description": "Publish and schedule Instagram Reels, photo posts and carousels through your own browser, analyze your insights and get advice on reach and followers. Nothing is posted without your approval."
     }
   ]
 }
