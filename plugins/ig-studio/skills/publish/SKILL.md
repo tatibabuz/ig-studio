@@ -1,6 +1,6 @@
 ---
 name: publish
-description: This skill should be used when the user asks to publish, post, repost or remove an Instagram Reel, photo, carousel or Story, schedule a post, or asks for captions, hashtags, a content calendar or a performance review for their Instagram account.
+description: This skill should be used when the user asks to publish, post, repost or remove an Instagram Reel, photo, carousel or Story, schedule a post, or asks for captions, hashtags or a content calendar for their Instagram account.
 ---
 
 # Publish to Instagram
